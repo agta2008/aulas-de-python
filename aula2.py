@@ -4,4 +4,4 @@ print("hello word")
 
 # operação
 
-print(null == 0)
+print(0)
