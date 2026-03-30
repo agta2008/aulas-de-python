@@ -1,2 +1,7 @@
 print("hello word")
-sssss
+
+
+
+# operação
+
+print(null == 0)
